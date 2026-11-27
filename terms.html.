@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apriselle – Terms of Use</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:800px;margin:50px auto;padding:0 24px;line-height:1.7;color:#29232d;background:#faf8f8}
+h1,h2{color:#713b50}
+a{color:#713b50}
+footer{margin-top:40px;padding-top:20px;border-top:1px solid #ddd;color:#777}
+</style>
+</head>
+<body>
+<h1>Apriselle Terms of Use</h1>
+<p><strong>Effective date:</strong> November 27, 2026</p>
+
+<h2>1. Acceptance of Terms</h2>
+<p>By installing or using Apriselle, you agree to these Terms of Use. If you do not agree, please do not use the application.</p>
+
+<h2>2. About Apriselle</h2>
+<p>Apriselle is a Roku music player that allows users to connect to compatible music servers, including Navidrome, gonic, and Supysonic.</p>
+<p>Apriselle is a client application. It does not provide its own music hosting, music catalog, or streaming service.</p>
+
+<h2>3. User Responsibilities</h2>
+<p>You are responsible for:</p>
+<ul>
+<li>Providing and maintaining your own compatible music server.</li>
+<li>Ensuring that you have the necessary rights and permissions to access and play your music.</li>
+<li>Providing accurate server connection information and credentials.</li>
+<li>Maintaining the security of your music server and login credentials.</li>
+<li>Complying with applicable laws when using the application.</li>
+</ul>
+
+<h2>4. Third-Party Music Servers</h2>
+<p>Apriselle connects to music servers operated or configured by users or other third parties. Those servers are not operated or controlled by Apriselle.</p>
+<p>Availability, performance, security, and functionality of those servers are outside Apriselle's control.</p>
+
+<h2>5. Acceptable Use</h2>
+<p>You agree not to use Apriselle to access content unlawfully, interfere with the operation of the application, or attempt to compromise systems or services.</p>
+
+<h2>6. Intellectual Property</h2>
+<p>Apriselle's application design, branding, and original software are protected by applicable intellectual property laws. These Terms do not grant ownership of the application or its intellectual property to users.</p>
+<p>Music and other content accessed through connected servers remain subject to the rights of their respective owners.</p>
+
+<h2>7. Availability and Updates</h2>
+<p>Apriselle is provided on an as-available basis. Features, compatibility, and functionality may change as the application is maintained and updated.</p>
+
+<h2>8. Disclaimer and Limitation of Liability</h2>
+<p>To the extent permitted by applicable law, Apriselle is provided without warranties of uninterrupted availability or compatibility with every server configuration.</p>
+<p>To the extent permitted by law, the developer is not responsible for issues arising from third-party music servers, network interruptions, user-provided content, or unauthorized access to systems outside the developer's control.</p>
+<p>Nothing in these Terms excludes rights or remedies that cannot legally be excluded.</p>
+
+<h2>9. Changes to These Terms</h2>
+<p>These Terms may be updated when the application or its requirements change. Updated versions will include a revised effective date.</p>
+
+<h2>10. Contact</h2>
+<p>For questions about these Terms, contact:</p>
+<p><strong>Email:</strong> <a href="mailto:apriselle@gmail.com">apriselle@gmail.com</a></p>
+
+<footer>&copy; 2026 Apriselle</footer>
+</body>
+</html>
